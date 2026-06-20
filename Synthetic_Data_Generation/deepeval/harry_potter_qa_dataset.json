@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "question": "What is the name of the wizarding bank in the Harry Potter series?",
+    "answer": "Gringotts"
+  },
+  {
+    "id": 2,
+    "question": "What is the core of Harry Potter's wand?",
+    "answer": "Phoenix feather (from Fawkes, Dumbledore's phoenix)"
+  },
+  {
+    "id": 3,
+    "question": "What creature is kept in the Chamber of Secrets?",
+    "answer": "A Basilisk"
+  },
+ {
+    "id": 4,
+    "question": "What is Voldemort's real name and why does it matter?",
+    "answer": "Lord Voldemort's true birth name is Tom Marvolo Riddle, born to a Muggle father and a pure-blood witch mother who died shortly after his birth. He despised his ordinary Muggle name and reinvented himself as Voldemort — a name so feared the wizarding world refused to speak it aloud. His obsession with erasing his Muggle roots became the foundation of his hatred and tyranny."
+  },
+  {
+    "id": 5,
+    "question": "Who is the Half-Blood Prince and what is the significance of that title?",
+    "answer": "The Half-Blood Prince is the self-given nickname of Severus Snape, Harry's brooding and deeply complex Potions teacher. The title reflects his mixed heritage — his mother, Eileen Prince, was a pure-blood witch, while his father, Tobias Snape, was a Muggle. Snape secretly inscribed this identity across his old Advanced Potion-Making textbook, which Harry unknowingly uses in his sixth year, uncovering brilliant spells and annotations that slowly reveal the hidden, layered tragedy of Snape's past."
+  }]

@@ -1,0 +1,20 @@
+[
+    {
+        "input": "Compare pausing to breathe with rushing debugging, citing Anya's rest-led breakthrough.",
+        "actual_output": null,
+        "expected_output": "- Pausing to breathe: It diffuses mental tension and helps reframe the problem. Anya paused, realized she was solving the wrong problem, and fixed it with a minimal three-line change.\n- Rushing debugging: It tends to tighten the knots and obscure the real issue. As her grandfather said, patience is part of solving the problem, not wasted time.",
+        "context": [
+            "On a quiet evening in a small village surrounded by coconut trees, a young programmer named Anya sat on her rooftop watching the sky change colors. She had spent the whole day trying to fix a stubborn bug in her code, but nothing worked. Frustrated, she closed her laptop and looked up at the stars instead. Her grandfather once told her, *“Problems are like knots — pulling harder only tightens them.”* Remembering this, Anya decided to stop thinking about the solution and simply rest. As the cool breeze passed by, an idea suddenly appeared in her mind — she had been solving the wrong problem all along. She rushed downstairs, opened her laptop again, and changed just three lines of code. The program finally ran perfectly. Smiling, she realized that sometimes the best solutions arrive when you pause and breathe. That night, Anya learned that patience is not wasting time — it is part of solving the problem itself.\n"
+        ],
+        "source_file": "example.txt"
+    },
+    {
+        "input": "How does pausing lead to identifying the real bug and a correct fix?",
+        "actual_output": null,
+        "expected_output": "Pausing creates distance from the problem, reducing frustration and cognitive noise, which lets you reframe what’s happening. In the story, Anya stopped forcing a fix, realized she was solving the wrong problem, and after resting identified the real issue and fixed it with a small, targeted change. So patience and a brief mental break can reveal the root cause and point to the correct solution.",
+        "context": [
+            "On a quiet evening in a small village surrounded by coconut trees, a young programmer named Anya sat on her rooftop watching the sky change colors. She had spent the whole day trying to fix a stubborn bug in her code, but nothing worked. Frustrated, she closed her laptop and looked up at the stars instead. Her grandfather once told her, *“Problems are like knots — pulling harder only tightens them.”* Remembering this, Anya decided to stop thinking about the solution and simply rest. As the cool breeze passed by, an idea suddenly appeared in her mind — she had been solving the wrong problem all along. She rushed downstairs, opened her laptop again, and changed just three lines of code. The program finally ran perfectly. Smiling, she realized that sometimes the best solutions arrive when you pause and breathe. That night, Anya learned that patience is not wasting time — it is part of solving the problem itself.\n"
+        ],
+        "source_file": "example.txt"
+    }
+]

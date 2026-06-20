@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "question": "Who is Harry Potter?",
+    "answer": "Harry Potter is a young wizard, the only child of James and Lily Potter, who were murdered by the dark lord Voldemort when Harry was just an infant. Miraculously surviving the killing curse, Harry was left with a lightning-bolt scar on his forehead — a mark that made him legendary in the wizarding world as 'The Boy Who Lived.'"
+  },
+  {
+    "id": 2,
+    "question": "What is Hogwarts School of Witchcraft and Wizardry?",
+    "answer": "Hogwarts is the most prestigious magical school in Britain, a grand ancient castle hidden from the Muggle world. It is divided into four houses — Gryffindor, Slytherin, Ravenclaw, and Hufflepuff — each named after its founder, where students aged eleven to seventeen learn the art of magic under the guidance of skilled wizarding professors."
+  },
+  {
+    "id": 3,
+    "question": "What are the Deathly Hallows?",
+    "answer": "The Deathly Hallows are three legendary magical objects said to have been gifted by Death himself to the three Peverell brothers: the Elder Wand, an unbeatable wand of immense power; the Resurrection Stone, which can summon the spirits of the dead; and the Invisibility Cloak, which renders its wearer completely unseen. Together, they are believed to make their possessor the Master of Death."
+  },
+  {
+    "id": 4,
+    "question": "Who are Harry Potter's two best friends?",
+    "answer": "Harry's two closest and most loyal companions are Ron Weasley, a warm-hearted and humorous young wizard from a large pure-blood family, and Hermione Granger, a brilliantly gifted witch of Muggle parentage known for her extraordinary intellect and dedication to knowledge. Together, the trio faces countless dangers throughout their years at Hogwarts."
+  },
+  {
+    "id": 5,
+    "question": "What is a Horcrux?",
+    "answer": "A Horcrux is one of the darkest and most sinister objects in dark magic — a container in which a dark wizard hides a fragment of their soul, achieved by committing murder. Voldemort created seven Horcruxes to achieve immortality, meaning he could not truly die as long as they remained intact. Harry and his friends spent much of their final years hunting down and destroying each one."
+  },
+  {
+    "id": 6,
+    "question": "Who is Albus Dumbledore?",
+    "answer": "Albus Percival Wulfric Brian Dumbledore is the wise and beloved headmaster of Hogwarts, widely regarded as the greatest wizard of his age. With his long silver beard, half-moon spectacles, and twinkling blue eyes, he serves as Harry's most trusted mentor and guide, orchestrating much of the strategy against Voldemort from the shadows, even beyond his own death."
+  },
+  {
+    "id": 7,
+    "question": "What is the Philosopher's Stone?",
+    "answer": "The Philosopher's Stone is a legendary alchemical object — a blood-red stone capable of transforming any metal into pure gold and producing the Elixir of Life, a potion that grants immortality. Created by the great alchemist Nicolas Flamel, it was secretly kept at Hogwarts in Harry's first year, where Voldemort desperately sought to possess it to restore his shattered body."
+  },
+  {
+    "id": 8,
+    "question": "What is the significance of the Sorting Hat at Hogwarts?",
+    "answer": "The Sorting Hat is a centuries-old enchanted hat that once belonged to Godric Gryffindor, one of Hogwarts' four founders. Each year, it is placed upon the heads of new first-year students and, by reading their minds and personalities, sorts them into one of the four houses — a placement that defines their friendships, rivalries, and entire Hogwarts journey."
+  },
+  {
+    "id": 9,
+    "question": "What is Voldemort's real name and why does it matter?",
+    "answer": "Lord Voldemort's true birth name is Tom Marvolo Riddle, born to a Muggle father and a pure-blood witch mother who died shortly after his birth. He despised his ordinary Muggle name and reinvented himself as Voldemort — a name so feared the wizarding world refused to speak it aloud. His obsession with erasing his Muggle roots became the foundation of his hatred and tyranny."
+  },
+  {
+    "id": 10,
+    "question": "Who is the Half-Blood Prince and what is the significance of that title?",
+    "answer": "The Half-Blood Prince is the self-given nickname of Severus Snape, Harry's brooding and deeply complex Potions teacher. The title reflects his mixed heritage — his mother, Eileen Prince, was a pure-blood witch, while his father, Tobias Snape, was a Muggle. Snape secretly inscribed this identity across his old Advanced Potion-Making textbook, which Harry unknowingly uses in his sixth year, uncovering brilliant spells and annotations that slowly reveal the hidden, layered tragedy of Snape's past."
+  }
+]
